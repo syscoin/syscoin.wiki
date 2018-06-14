@@ -1,7 +1,7 @@
 **This notice is for all cryptocurrency users who download Windows-based installers from Github.com’s release pages for their respective projects. Developers of these projects may be targeted for the particular attack described below:**
 
 # Notice
-**14 June, 2018 at 10:35 PM UTC** – The Blockchain Foundry team received reports of Windows Defender SmartScreen showing the syscoincore-3.0.4-win64-setup.exe by “Unknown Publisher”, which led to the investigation of this issue.
+**On 13 June, 2018 at 6:05 PM UTC** – The Blockchain Foundry team received reports of Windows Defender SmartScreen showing the syscoincore-3.0.4-win64-setup.exe by “Unknown Publisher”, which led to the investigation of this issue.
 
 ## What Happened?
 Upon investigation, the Syscoin developers found that a malicious, unsigned copy of the Windows Syscoin 3.0.4.1 installer was made available via the Syscoin Github release page on June 9th, 2018 due to a compromised GitHub account. This installer contained malicious code. (Trojan:Win32/Feury.B!cl)
