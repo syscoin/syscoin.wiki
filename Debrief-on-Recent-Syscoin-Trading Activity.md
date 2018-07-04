@@ -11,7 +11,7 @@ In the interim, speculation was rife (as is common in the crypto community) as t
 While not as sensational as the first two options, the truth turned out to be "something else entirely" -  a combination of (mostly) ordinary events that we've gone into detail about  below.
 
 We go into quite a bit of detail below, so if you want to read this later, the short version is that after our investigation, we've determined that:
-
+* Syscoin was not hacked.
 * The Syscoin chain was not attacked.
 * The Syscoin chain is fully operational as per design.
 
@@ -56,6 +56,7 @@ The transactions were going through, but were taking a little longer - Appro
 
 As all of these events coincided with each other, they understandably spawned a fairly dramatic response in the crypto community. As Syscoin 3 and Blockmarket Desktop 3.0 recently just launched, there has been an increased awareness of Syscoin in the space. It is very possible that the early speculation was a natural phenomenon. Our observations conclude that the later action was extremely aberrant and as stated,  we've determined:
 
+* Syscoin was not hacked.
 * The Syscoin chain was not attacked
 * The Syscoin chain is fully operational as per design.
 
