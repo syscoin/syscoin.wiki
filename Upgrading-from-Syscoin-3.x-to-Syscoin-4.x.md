@@ -1,6 +1,6 @@
 If you have already upgraded to Syscoin 4.0.0 successfully, you only need to install the latest version of [Syscoin 4.x](https://github.com/syscoin/syscoin/releases) and skip these steps.
 
-### This upgrade procedure has TWO parts:
+#### This upgrade procedure has TWO parts:
 
 1. You will DUMP your existing Syscoin 3.x wallet keys from Blockmarket or Syscoin QT 3.x into a text file in your public folder. 
 2. You will then need to IMPORT the newly created file into a Syscoin 4.x wallet. 
@@ -14,7 +14,7 @@ If you have already upgraded to Syscoin 4.0.0 successfully, you only need to ins
 
 ---
 
-### GETTING STARTED (click to expand):
+#### GETTING STARTED (click to expand):
 
 <details>
 <summary>Find your DATA FOLDER</summary>
@@ -201,7 +201,7 @@ Install and Run the latest version of [Fusion](https://github.com/syscoin/Syscoi
 
 ---
 
-### ENCRYPTING YOUR WALLET 
+#### ENCRYPTING YOUR WALLET 
 You can use either a password (one word or string of characters) or a passphrase (multiple words or characters with spaces between) to encrypt your wallet.
 
 <details>
