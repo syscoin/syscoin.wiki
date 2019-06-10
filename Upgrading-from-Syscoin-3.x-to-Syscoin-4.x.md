@@ -24,9 +24,9 @@ The DATA FOLDER is found here:
 >
 > * WINDOWS: `C:\Users[USERNAME]\AppData\Roaming\Syscoin`
 >
-> * LINUX: `/home/[USERNAME]/.Syscoin` or '~/.bitcoin/'
-> You may need to do a "ls -a" to see directories that start with a dot.
-
+> * LINUX: `/home/[USERNAME]/.Syscoin` or `~/.syscoin/` 
+>  You may need to do a "ls -a" to see directories that start with a dot.
+>
 </details>
 
 <details>
