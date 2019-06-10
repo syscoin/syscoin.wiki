@@ -213,7 +213,7 @@ You can use either a password (one word or string of characters) or a passphrase
 <details><summary> Encrypting your wallet in Spark</summary>
 
 >  
-> * In Spark, press the Lock icon in the top righ menu, then hit Encrypt Wallet  
+> * In Spark, press the Lock icon in the top right menu, then hit Encrypt Wallet  
 > Enter your password or passphrase, twice to confirm.
 > Then press Encrypt Wallet button when you are done.
 >
