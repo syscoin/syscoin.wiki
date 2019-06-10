@@ -175,7 +175,7 @@ Install and Run the latest version of [Fusion](https://github.com/syscoin/Syscoi
 >
 > * You should now creat a new address and send your entire balance to this new address to ensure that your HD seed is up-to-date.
 > 
-> * Delete the `sys3dump.bmwalletdump` file that you created in Step 2. It is an openly readable text file that displays your private keys. Be sure to remove it from your Trash (MAC) or Recycle Bin(WINDOWS)
+> * Delete the `sys3dump.bmwalletdump` file that you created in Step 2. It is an openly readable text file that displays your private keys. Be sure to remove it from your Trash (MAC) or Recycle Bin (WINDOWS)
 >
 * You are done!
 </details>
