@@ -41,6 +41,18 @@ If you have already installed Syscoin Qt 4, Spark 4 or Fusion 4, you can skip th
 
 </details>
 
+<details>
+<summary>Unlocking your wallet</summary>
+
+> * In Syscoin Qt 3.x go to Console: Tools->Debug Console and type:  
+> `walletpassphrase “mypasswordorpassphrase” 180`  
+> And press ENTER (180 = this the amount of time to remain open in seconds)
+>
+> * In Blockmarket: Click the Lock icon in the upper right menu.  
+> Enter your password/passphrase in the form field and press the Unlock button
+>
+</details>
+
 ### 1. DUMPING YOUR WALLET TO A FILE (choose your existing wallet):
 
 <details>
@@ -175,7 +187,53 @@ Install and Run the latest version of [Fusion](https://github.com/syscoin/Syscoi
 >
 > * You should now creat a new address and send your entire balance to this new address to ensure that your HD seed is up-to-date.
 > 
-> * Delete the `sys3dump.bmwalletdump` file that you created in Step 2. It is an openly readable text file that displays your private keys. Be sure to remove it from your Trash (MAC) or Recycle Bin (WINDOWS)
+> * Delete the `sys3dump.bmwalletdump` file that you created in Step 2.  
+>  It is an openly readable text file that displays your private keys. Be sure to remove it from your Trash (MAC) or Recycle Bin (WINDOWS)
 >
-* You are done!
+* You are done! If you wish to encrypt your wallet, move on to ENCRYPTING YOUR WALLET.
 </details>
+
+### ENCRYPTING YOUR WALLET 
+You can use either a password (one word or string of characters) or a passphrase (multiple words or characters with spaces between) to encrypt your wallet.
+
+<details>
+
+<summary> Encrypting your wallet in Syscoin Qt 4.x</summary>  
+
+>  
+> * In Syscoin QT 4.x, go to Console: Window->Console and type:
+> walletpassphrase "yourpasswordorpassphrase"
+>
+> * Be sure to write down your password or passphrase and save it in a safe place.  
+>  
+> * You are done! Enjoy your Syscoin Wallet!
+>    
+</details>
+
+<details><summary> Encrypting your wallet in Spark</summary>
+
+>  
+> * In Spark, press the Lock icon in the top righ menu, then hit Encrypt Wallet  
+> Enter your password or passphrase, twice to confirm.
+> Then press Encrypt Wallet button when you are done.
+>
+> * Be sure to write down your password or passphrase and save it in a safe place.  
+>  
+> * You are done! Enjoy your Syscoin Wallet!
+>  
+</details>
+<details><summary> Encrypting your wallet in Fusion</summary>
+
+>  
+> * In Syscoin Fusion 4.x, go to Tools>Wallet Tools->Lock Wallet  
+> Enter your new password or passphrase in the form field  
+> Press the OK button
+>
+> * Be sure to write down your password or passphrase and save it in a safe place.  
+>  
+> * You are done! Enjoy your Syscoin Wallet!
+> 
+</details>
+
+
+
