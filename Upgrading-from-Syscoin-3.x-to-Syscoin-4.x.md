@@ -41,7 +41,7 @@ If you have already installed Syscoin Qt 4, Spark 4 or Fusion 4, you can skip th
 
 </details>
 
-### 1. DUMPING YOUR WALLET TO A FILE (choose your current wallet):
+### 1. DUMPING YOUR WALLET TO A FILE (choose your existing wallet):
 
 <details>
 <summary>Dumping your wallet from Blockmarket</summary>
@@ -100,7 +100,7 @@ Navigate to where you saved your `sys3dump.bmwalletdump` file.
 * If you see the `sys3dump.bmwalletdump` file, you have completed this step and may move on to Step 2: IMPORTING YOUR DUMP FILE.
 </details>
 
-### 2. IMPORTING YOUR DUMP FILE:
+### 2. IMPORTING YOUR DUMP FILE (choose your upgrade wallet):
 <details> <summary> Importing into Syscoin Qt 4.x </summary>
 
 >
