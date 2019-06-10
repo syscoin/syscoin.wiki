@@ -1,4 +1,7 @@
-## This upgrade procedure has TWO parts:
+## Upgrading from Syscoin 3.x to Syscoin 4.x
+
+### This upgrade procedure has TWO parts:
+
 1. You will DUMP your existing Syscoin 3.x wallet keys from Blockmarket or Syscoin QT 3.x into a text file in your public folder. 
 2. You will then need to IMPORT the newly created file into a Syscoin 4.x wallet. 
 
@@ -6,11 +9,11 @@ If you have already upgraded to Syscoin 4.0.0, you only need to install the late
 
 > WARNING: If you have a DATA FOLDER called `Syscoin` from a previous installation of Syscoin 2, you will need to rename it `Syscoin2` or you will encounter errors attempting to read incompatible data. 
 >
-> But don't worry, Syscoin 4 will create a DATA FOLDER called `Syscoin` if you do not have one. 
+> Syscoin 4 will create a DATA FOLDER called `Syscoin` if you do not have one. 
 >
 > To start, open either Blockmarket or Syscoin Qt 3.x and unlock the wallet. You do NOT need to synchronise to the Syscoin 3 chain.
 
- 
+---
 
 ### GETTING STARTED (click to expand):
 
@@ -52,6 +55,8 @@ If you have already installed Syscoin Qt 4, Spark 4 or Fusion 4, you can skip th
 > Enter your password/passphrase in the form field and press the Unlock button
 >
 </details>
+
+---
 
 ### 1. DUMPING YOUR WALLET TO A FILE (choose your existing wallet):
 
@@ -111,6 +116,8 @@ Navigate to where you saved your `sys3dump.bmwalletdump` file.
 >
 * If you see the `sys3dump.bmwalletdump` file, you have completed this step and may move on to Step 2: IMPORTING YOUR DUMP FILE.
 </details>
+
+---
 
 ### 2. IMPORTING YOUR DUMP FILE (choose your upgrade wallet):
 <details> <summary> Importing into Syscoin Qt 4.x </summary>
@@ -192,6 +199,8 @@ Install and Run the latest version of [Fusion](https://github.com/syscoin/Syscoi
 >
 * You are done! If you wish to encrypt your wallet, move on to ENCRYPTING YOUR WALLET.
 </details>
+
+---
 
 ### ENCRYPTING YOUR WALLET 
 You can use either a password (one word or string of characters) or a passphrase (multiple words or characters with spaces between) to encrypt your wallet.
