@@ -5,12 +5,13 @@ If you have already upgraded to Syscoin 4.0.0 successfully, you only need to ins
 
 1. You will DUMP your existing Syscoin 3.x wallet keys from Blockmarket or Syscoin QT 3.x into a text file in your public folder. 
 2. You will then need to IMPORT the newly created file into a Syscoin 4.x wallet. 
-
-> WARNING: If you have a DATA FOLDER called `Syscoin` from a previous installation of Syscoin 2, you will need to rename it `Syscoin2` or you will encounter errors attempting to read incompatible data. 
 >
-> Syscoin 4 will create a DATA FOLDER called `Syscoin` if you do not have one. 
+>  
+> **WARNING:** If you have a DATA FOLDER called `Syscoin` from a previous installation of **Syscoin 2.x**, you will need to rename it `Syscoin2` or you will encounter errors attempting to read incompatible data.  
+>  
 >
-> To start, open either Blockmarket or Syscoin Qt 3.x and unlock the wallet. You do NOT need to synchronise to the Syscoin 3 chain.
+**TO START**, open either Blockmarket or Syscoin Qt 3.x and unlock the wallet. You do NOT need to synchronise to the Syscoin 3 chain. Syscoin 4.x will create a DATA FOLDER called `Syscoin` if you do not have one. 
+  
 
 ---
 
