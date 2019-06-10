@@ -36,7 +36,7 @@ The DATA FOLDER is found here:
 If you have already installed Syscoin Qt 4, Spark 4 or Fusion 4, you can skip these steps.
 > * Rename any existing `Syscoin` DATA FOLDER from Syscoin 2.x to `Syscoin2`.
 > * If you do not have a `Syscoin` DATA FOLDER, Syscoin 4 will create one for you when run.
-> * Syscoin 3 uses a DATA FOLDER called `SyscoinCore` - _leave this folder alone_.
+> * Syscoin 3 uses a DATA FOLDER called `SyscoinCore` which should be one level higher in your folders list - _leave this folder alone_ or you will not be able to run your current Syscoin 3.x wallet!
 
 
 </details>
