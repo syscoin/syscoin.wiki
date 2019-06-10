@@ -80,9 +80,9 @@ If you have already installed Syscoin Qt 4, Spark 4 or Fusion 4, you can skip th
 <summary>Dumping your wallet from Syscoin Qt 3.x</summary>
 
 >
-> * Unlock your wallet: Settings->Unlock wallet
+> * Unlock your wallet.
 >
-> * Open the console, Go to Tools->Debug Console
+> * You may already be in the Console. If you are not, then open the console: Go to Tools->Debug Console
 >
 > On WINDOWS type:
 > `dumpwallet "C:\Users\Public\sys3dump.bmwalletdump"`
