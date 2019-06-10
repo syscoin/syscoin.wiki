@@ -1,4 +1,3 @@
-## Upgrading from Syscoin 3.x to Syscoin 4.x
 If you have already upgraded to Syscoin 4.0.0 successfully, you only need to install the latest version of [Syscoin 4.x](https://github.com/syscoin/syscoin/releases) and skip these steps.
 
 ### This upgrade procedure has TWO parts:
