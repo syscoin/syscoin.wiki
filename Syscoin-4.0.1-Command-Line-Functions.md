@@ -1,3 +1,21 @@
+## Table of Contents
+ 
+[Blockchain](#blockchain)  
+[Control](#control)  
+[Generating](#generating)  
+[Governance](#governance)  
+[Governancewallet](#governancewallet)  
+[Mining](#mining)  
+[Network](#network)  
+[Rawtransactions](#rawtransactions)  
+[Syscoin](#syscoin)  
+[Syscoinwallet](#syscoinwallet)  
+[Utilities](#utilities)  
+[Wallet](#wallet)  
+[Zmq](#zmq)  
+
+## Blockchain
+
 <details><summary>getbestblockhash</summary>
 
 ```
@@ -825,6 +843,8 @@ Result:
 ```
 </details>
 
+## Control
+
 <details><summary>getmemoryinfo ( "mode" )</summary>
 
 ```
@@ -953,6 +973,8 @@ Examples:
 ```
 </details>
 
+## Generating
+
 <details><summary>generate nblocks ( maxtries )</summary>
 
 ```
@@ -994,6 +1016,8 @@ If you are running the syscoin core wallet, you can get a new address to send th
 > syscoin-cli getnewaddress 
 ```
 </details>
+
+## Governance
 
 <details><summary>getgovernanceinfo</summary>
 
@@ -1158,6 +1182,8 @@ Examples:
 ```
 </details>
 
+## Governancewallet
+
 <details><summary>gobject "command"</summary>
 
 ```
@@ -1238,6 +1264,8 @@ Examples:
 > curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "masternodebroadcast", "params": [decode, "message"] }' -H 'content-type: text/plain;' http://127.0.0.1:8370/
 ```
 </details>
+
+## Mining
 
 <details><summary>createauxblock "address"</summary>
 
@@ -1513,6 +1541,8 @@ Examples:
 > curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "submitheader", "params": ["aabbcc"] }' -H 'content-type: text/plain;' http://127.0.0.1:8370/
 ```
 </details>
+
+## Network
 
 <details><summary>addnode "node" "command"</summary>
 
@@ -1830,6 +1860,8 @@ Arguments:
 1. state    (boolean, required) true to enable networking, false to disable
 ```
 </details>
+
+## Rawtransactions
 
 <details><summary>analyzepsbt "psbt"</summary>
 
@@ -2260,7 +2292,6 @@ Examples:
 <details><summary>fundrawtransaction "hexstring" ( options iswitness )</summary>
 
 ```
-
 Add inputs to a transaction until it has enough in value to meet its out value.
 This will not modify existing inputs, and will add at most one change output to the outputs.
 No existing outputs will be modified unless "subtractFeeFromOutputs" is specified.
@@ -2580,6 +2611,8 @@ Examples:
 > syscoin-cli utxoupdatepsbt "psbt"
 ```
 </details>
+
+## Syscoin
 
 <details><summary>addressbalance "address"</summary>
 
@@ -2970,7 +3003,6 @@ Examples:
 <details><summary>syscoindecoderawtransaction "hexstring"</summary>
 
 ```
-
 Decode raw syscoin transaction (serialized, hex-encoded) and display information pertaining to the service that is included in the transactiion data output(OP_RETURN)
 
 Arguments:
@@ -3004,7 +3036,6 @@ Examples:
 <details><summary>syscoingetspvproof "txid" ( "blockhash" )</summary>
 
 ```
-
 Returns SPV proof for use with inter-chain transfers.
 
 Arguments:
@@ -3017,17 +3048,14 @@ Result:
 Examples:
 > syscoin-cli syscoingetspvproof dfc7eac24fa89b0226c64885f7bedaf132fc38e8980b5d446d76707027254490
 > curl --user myusername --data-binary '{"jsonrpc": "1.0", "id":"curltest", "method": "syscoingetspvproof", "params": [dfc7eac24fa89b0226c64885f7bedaf132fc38e8980b5d446d76707027254490] }' -H 'content-type: text/plain;' http://127.0.0.1:8370/
+
 ```
 </details>
 
-help: unknown command: syscoingettxroot
-```
-</details>
 
 <details><summary>syscoinsetethheaders [blocknumber, blockhash, previoushash, txroot, txreceiptroot] ...</summary>
 
 ```
-
 Sets Ethereum headers in Syscoin to validate transactions through the SYSX bridge.
 
 Arguments:
@@ -3153,6 +3181,9 @@ Example:
 > syscoin-cli tpstestsetenabled true
 ```
 </details>
+
+## Syscoinwallet
+
 
 <details><summary>assetallocationburn asset_guid "address" amount "ethereum_destination_address"</summary>
 
@@ -3490,6 +3521,8 @@ Examples:
 ```
 </details>
 
+## Utilities
+
 <details><summary>createmultisig nrequired ["key",...] ( "address_type" )</summary>
 
 ```
@@ -3693,10 +3726,11 @@ As a JSON-RPC call
 ```
 </details>
 
+## Wallet
+
 <details><summary>abandontransaction "txid"</summary>
 
 ```
-
 Mark in-wallet transaction <txid> as abandoned
 This will mark this transaction and all its in-wallet descendants as abandoned which will allow
 for their inputs to be respent.  It can be used to replace "stuck" or evicted transactions.
@@ -3715,7 +3749,6 @@ Examples:
 <details><summary>abortrescan</summary>
 
 ```
-
 Stops current wallet rescan triggered by an RPC call, e.g. by an importprivkey call.
 Note: Use "getwalletinfo" to query the scanning progress.
 
@@ -3735,7 +3768,6 @@ As a JSON-RPC call
 <details><summary>addmultisigaddress nrequired ["key",...] ( "label" "address_type" )</summary>
 
 ```
-
 Add a nrequired-to-sign multisignature address to the wallet. Requires a new wallet backup.
 Each key is a Syscoin address or hex-encoded public key.
 This functionality is only intended for use with non-watchonly addresses.
@@ -5350,6 +5382,7 @@ Examples:
 ```
 </details>
 
+## Zmq
 <details><summary>getzmqnotifications</summary>
 
 ```
