@@ -1,21 +1,27 @@
-If you have already upgraded to Syscoin 4.0.0 successfully, you only need to install the latest version of [Syscoin 4.x](https://github.com/syscoin/syscoin/releases) and skip these steps.
 
-#### This upgrade procedure has TWO parts:
+_If you have already upgraded to Syscoin 4.0.0 successfully, you only need to install the latest version of [Syscoin 4.x](https://github.com/syscoin/syscoin/releases) and skip these steps._
 
-1. You will DUMP your existing Syscoin 3.x wallet keys from Blockmarket or Syscoin QT 3.x into a text file in your public folder. 
-2. You will then need to IMPORT the newly created file into a Syscoin 4.x wallet. 
+
+
+### This upgrade procedure has TWO parts:
+
+**1.** You will DUMP your existing Syscoin 3.x wallet keys from Blockmarket or Syscoin QT 3.x into a text file in your public folder.   
+  
+**2.** You will then need to IMPORT the newly created file into a Syscoin 4.x wallet. 
 >
 >  
 > **WARNING:** If you have a DATA FOLDER called `Syscoin` from a previous installation of **Syscoin 2.x**, you will need to rename it `Syscoin2` or you will encounter errors attempting to read incompatible data.  
 >  
 >
-**TO START**, open either Blockmarket or Syscoin Qt 3.x and unlock the wallet. You do NOT need to synchronise to the Syscoin 3 chain. Syscoin 4.x will create a DATA FOLDER called `Syscoin` if you do not have one. 
+
+<details>
+<summary><B>GETTING STARTED (click to expand):</B><br></summary>  
+   
   
+  <br>
 
----
-
-#### GETTING STARTED (click to expand):
-
+TO START, open either Blockmarket or Syscoin Qt 3.x and unlock the wallet. You do NOT need to synchronise to the Syscoin 3 chain. Syscoin 4.x will create a DATA FOLDER called `Syscoin` if you do not have one.   
+  
 <details>
 <summary>Find your DATA FOLDER</summary>
 
@@ -55,8 +61,9 @@ If you have already installed Syscoin Qt 4, Spark 4 or Fusion 4, you can skip th
 >
 </details>
 
----
+</details>
 
+---
 ### 1. DUMPING YOUR WALLET TO A FILE (choose your existing wallet):
 
 <details>
@@ -201,7 +208,12 @@ Install and Run the latest version of [Fusion](https://github.com/syscoin/Syscoi
 
 ---
 
-#### ENCRYPTING YOUR WALLET 
+<details>
+<summary><B>ENCRYPTING YOUR WALLET (click to expand):</B><br></summary>  
+   
+  
+  <br>
+
 You can use either a password (one word or string of characters) or a passphrase (multiple words or characters with spaces between) to encrypt your wallet.
 
 <details>
@@ -242,6 +254,6 @@ You can use either a password (one word or string of characters) or a passphrase
 > * You are done! Enjoy your Syscoin Wallet!
 > 
 </details>
-
+</details>
 
 
