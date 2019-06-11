@@ -151,7 +151,7 @@ tpstestsetenabled [enabled]
   
 assetallocationburn asset_guid "address" amount "ethereum_destination_address"  
 assetallocationlock asset_guid "addressfrom" "txid" output_index ( "witness" )  
-assetallocationmint asset_guid "address" amount blocknumber "tx_hex" "txroot_hex" "txmerkleproof_hex" "merklerootpath_hex"   "receipt_hex" "receiptroot_hex" "receiptmerkleproof_hex" ( "witness" )
+assetallocationmint asset_guid "address" amount blocknumber "tx_hex" "txroot_hex" "txmerkleproof_hex" "merklerootpath_hex"  "receipt_hex" "receiptroot_hex" "receiptmerkleproof_hex" ( "witness" )  
 assetallocationsend asset_guid "address_sender" "address_receiver" amount  
 assetallocationsendmany asset_guid "addressfrom" [assetallocationsend object]... ( "witness" )  
 assetnew "address" "symbol" "public_value" "contract" precision total_supply max_supply update_flags "witness"  
