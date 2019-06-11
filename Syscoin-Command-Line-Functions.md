@@ -1,4 +1,19 @@
-[TOC]
+## Table of Contents
+[Control](#control)  
+[Blockchain](#blockchain)  
+[Control](#control-1)  
+[Generating](#generating)  
+[Governance](#governance)  
+[Governancewallet](#governancewallet)  
+[Mining](#mining)  
+[Network](#network)  
+[Rawtransactions](#rawtransactions)  
+[Syscoin](#syscoin)  
+[Syscoinwallet](#syscoinwallet)  
+[Utilities](#utilities)  
+[Wallet](#wallet)  
+[Zmq](#zmq)  
+
 
 ## Blockchain
 
