@@ -9,20 +9,16 @@ _If you have already upgraded to Syscoin 4.0.0 successfully, you only need to in
   
 **2.** You will then need to IMPORT the newly created file into a Syscoin 4.x wallet. 
 >
->  
-> **WARNING:** If you have a DATA FOLDER called `Syscoin` from a previous installation of **Syscoin 2.x**, you will need to rename it `Syscoin2` or you will encounter errors attempting to read incompatible data.  
->
 > **WARNING:** Do NOT copy your wallet.dat into the new 'Syscoin' folder. Syscoin 3 and Syscoin 4 wallet.dat files are incompatible.
 >  
 >
 
-<details>
-<summary><B>GETTING STARTED (click to expand):</B><br></summary>  
-   
-  
-  <br>
 
-TO START, open either Blockmarket or Syscoin Qt 3.x and unlock the wallet. You do NOT need to synchronise to the Syscoin 3 chain. Syscoin 4.x will create a DATA FOLDER called `Syscoin` if you do not have one.   
+### GET A CLEAN START:
+   
+Rename any DATA FOLDER called `Syscoin`. If you have a DATA FOLDER called `Syscoin` from a previous installation of **Syscoin 2.x**, you will need to rename it `Syscoin2` or you will encounter errors attempting to read incompatible data.  **Syscoin 4.x** creates and writes to a DATA FOLDER called `Syscoin`. 
+
+Now you will need to open either Blockmarket or Syscoin Qt 3.x and unlock the wallet. You do NOT need to synchronise to the Syscoin 3 chain.   
   
 <details>
 <summary>Find your DATA FOLDER</summary>
@@ -61,7 +57,7 @@ If you have already installed Syscoin Qt 4, Spark 4 or Fusion 4, you can skip th
 > * In Blockmarket: Click the Lock icon in the upper right menu.  
 > Enter your password/passphrase in the form field and press the Unlock button
 >
-</details>
+
 
 </details>
 
