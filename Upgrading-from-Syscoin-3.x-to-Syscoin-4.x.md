@@ -11,6 +11,8 @@ _If you have already upgraded to Syscoin 4.0.0 successfully, you only need to in
 >
 >  
 > **WARNING:** If you have a DATA FOLDER called `Syscoin` from a previous installation of **Syscoin 2.x**, you will need to rename it `Syscoin2` or you will encounter errors attempting to read incompatible data.  
+>
+> **WARNING:** Do NOT copy your wallet.dat into the new 'Syscoin' folder. Syscoin 3 and Syscoin 4 wallet.dat files are incompatible.
 >  
 >
 
