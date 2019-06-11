@@ -221,8 +221,9 @@ You can use either a password (one word or string of characters) or a passphrase
 <summary> Encrypting your wallet in Syscoin Qt 4.x</summary>  
 
 >  
-> * In Syscoin QT 4.x, go to Console: Window->Console and type:
-> walletpassphrase "yourpasswordorpassphrase"
+> * In Syscoin QT 4.x, go to Console: Window->Console and type:  
+> walletpassphrase "yourpasswordorpassphrase"  
+> Press Enter
 >
 > * Be sure to write down your password or passphrase and save it in a safe place.  
 >  
