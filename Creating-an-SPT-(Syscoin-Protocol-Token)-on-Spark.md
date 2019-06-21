@@ -12,15 +12,25 @@ Syscoin can be purchased at [Bittrex](https://international.bittrex.com/Market/I
 <details><summary>2. Open Create Token Menu</summary>
 
 * Go to the Create Token Dialogue in the main menu.  
-![](https://github.com/syscoin/Wiki-Resources/blob/master/SPT_Creation/images/CreateTokenMenu.png)  
+![](https://github.com/syscoin/Wiki-Resources/blob/master/Spark/SPT_Creation/images/CreateTokenMenu.png)  
 You will see the Issue New Token form with 9 fields:
-![](https://github.com/syscoin/Wiki-Resources/blob/master/SPT_Creation/images/IssueNewTokenDialogue.png)
+![](https://github.com/syscoin/Wiki-Resources/blob/master/Spark/SPT_Creation/images/IssueNewTokenDialogue.png)
 </details>
 
-<details><summary>2. Create Your Token Symbol</summary>
+<details><summary>3. Token Symbol</summary>
 
-* The token symbol field is a 3 to 8 character alphanumeric string used to identify your token on exchanges, wallets, block explorers and any application that supports SPT's. Symbols may contain letters or numbers only. All symbols must be uppercase and not contain any special characters.  Many exchanges support 5 characters maximum.
+![](https://github.com/syscoin/Wiki-Resources/blob/master/Spark/SPT_Creation/images/SymbolField.png)  
+* The _Token Symbol_ field is a 3 to 8 character alphanumeric string used to identify your token on exchanges, wallets, block explorers and any application that supports SPT's. Symbols may contain letters or numbers only. All Symbols must be uppercase and not contain any special characters.    
+* Some exchanges support a maximum of 5 characters.
+* This is a REQUIRED field.    
 >Examples:  
 >```aA& ``` - is not a valid Symbol  
 >```APX12``` - is a valid Symbol  
+</details>
+
+<details><summary>4. Public Value</summary>
+
+![](https://github.com/syscoin/Wiki-Resources/blob/master/Spark/SPT_Creation/images/PublicValue.png)  
+* _Public Value_ is a text string that includes any information you would like quickly and easily accessible to users through block explorers, wallets or other applications that support SPT's that gives details about your token, such as a short description or reason for creation.
+* Up to a maximum of 256 characters.
 </details>
