@@ -49,3 +49,12 @@ You will see the Issue New Token form with 9 fields:
 * This is a REQUIRED field.
 
 </details>
+<details><summary>6. Initial Supply</summary>
+
+![](https://github.com/syscoin/Wiki-Resources/blob/master/Spark/SPT_Creation/images/InitialSupply.png)  
+* _Initial Supply_ is the number of tokens created in the initial allocation, when you first create the token.   
+* These MUST NOT EXCEED the number of tokens in _Maximum Supply_.  
+* These WILL NOT appear in the _My Tokens_ page, but in the _Distribute Tokens_ page.  
+* These can only be distributed using the _Distribute Tokens_ function.  
+
+</details>
