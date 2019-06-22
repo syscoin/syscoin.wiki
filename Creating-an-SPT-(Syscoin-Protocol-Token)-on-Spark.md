@@ -2,6 +2,8 @@
 
 # Creating an SPT Token on Spark
 
+#### CLICK TO EXPAND
+
 <details><summary>1. Install Spark wallet</summary>
 
 * Go to https://github.com/blockchainfoundryinc/syscoin-spark-wallet/releases  
@@ -38,7 +40,7 @@ You will see the Issue New Token form with 9 fields:
 * This is NOT a REQUIRED field.
 </details>
 
-<details><summary>4. Owner Address</summary>
+<details><summary>5. Owner Address</summary>
 
 ![](https://github.com/syscoin/Wiki-Resources/blob/master/Spark/SPT_Creation/images/OwnerAddress.png)  
 * _Owner Address_ is the address used to fund the creation of your token, and the owner of the allocation of tokens created in the _Initial Supply of Asset_.  
