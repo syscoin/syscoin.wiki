@@ -1,3 +1,5 @@
+![](https://github.com/syscoin/Wiki-Resources/blob/master/Spark/SPT_Creation/images/IssueNewTokenScreen.png)  
+
 # Creating an SPT Token on Spark
 
 <details><summary>1. Install Spark wallet</summary>
