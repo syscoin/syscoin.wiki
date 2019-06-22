@@ -32,7 +32,8 @@ You will see the Issue New Token form with 9 fields:
 
 ![](https://github.com/syscoin/Wiki-Resources/blob/master/Spark/SPT_Creation/images/PublicValue.png)  
 * _Public Value_ is a text string that includes any information you would like quickly and easily accessible to users through block explorers, wallets or other applications that support SPT's that gives details about your token, such as a short description or reason for creation.
-* Up to a maximum of 256 characters.
+* Up to a maximum of 256 characters.  
+* This is NOT a REQUIRED field.
 </details>
 
 <details><summary>4. Owner Address</summary>
@@ -40,6 +41,7 @@ You will see the Issue New Token form with 9 fields:
 ![](https://github.com/syscoin/Wiki-Resources/blob/master/Spark/SPT_Creation/images/OwnerAddress.png)  
 * _Owner Address_ is the address used to fund the creation of your token, and the owner of the allocation of tokens created in the _Initial Supply of Asset_.  
 * The dropdown will show only Syscoin addresses with a balance large enough to create a token.
-* Choose one of the addresses in the dropdown.
+* Choose one of the addresses in the dropdown.  
+* This is a REQUIRED field.
 
 </details>
