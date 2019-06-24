@@ -13,13 +13,17 @@ download and install the latest Spark wallet.
 Syscoin can be purchased at [Bittrex](https://international.bittrex.com/Market/Index?MarketName=BTC-SYS), [Binance](https://www.binance.com/en/trade/SYS_BTC), [Flyp.me](https://flyp.me/) or [Changelly](https://changelly.com/)
 </details>
 
-<details><summary>Open Create Token Menu</summary>
+<details><summary>Complete the Create Token Form</summary>
 
 * Go to the Create Token Dialogue in the main menu.  
 ![](https://github.com/syscoin/Wiki-Resources/blob/master/Spark/SPT_Creation/images/CreateTokenMenu.png)  
 You will see the Issue New Token form with 9 fields:
-![](https://github.com/syscoin/Wiki-Resources/blob/master/Spark/SPT_Creation/images/IssueNewTokenDialogue.png)
+![](https://github.com/syscoin/Wiki-Resources/blob/master/Spark/SPT_Creation/images/IssueNewTokenDialogue.png)  
+* You will need to complete each field of this form with the specifications for your token. More information on each form field and what they are are detailed below:
+___
 </details>
+
+### Form Field Details  
 
 <details><summary>1. Token Symbol</summary>
 
@@ -65,6 +69,8 @@ You will see the Issue New Token form with 9 fields:
 * _Precision_ is the number of units that your token can be divisible by.  
 * Choose a number between 0 and 8 from the dropdown.  
 * Precision also affects _Maximum Supply_. There are a maximum 18 decimal places. Precision 0 will allow 9^18 indivisible tokens, Precision 1 will allow 9^17 tokens divisible by 10, Precision 2 will allow 9^16 tokens divisible by 100 etc.
+* This is a REQUIRED field.
+* Default is set to 8 (Bitcoin Precision)
 
 > EXAMPLE:  
 > Precision 0 = Units cannot be divided and will be represented by whole numbers only.  
