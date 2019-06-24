@@ -64,8 +64,13 @@ You will see the Issue New Token form with 9 fields:
 ![](https://github.com/syscoin/Wiki-Resources/blob/master/Spark/SPT_Creation/images/Precision.png)   
 * _Precision_ is the number of units that your token can be divisible by.  
 * Choose a number between 0 and 8 from the dropdown.  
+* Precision also affects _Maximum Supply_. There are a maximum 18 decimal places. Precision 0 will allow 9^18 indivisible tokens, Precision 1 will allow 9^17 tokens divisible by 10, Precision 2 will allow 9^16 tokens divisible by 100 etc.
 
 > EXAMPLE:  
 > Precision 0 = Units cannot be divided and will be represented by whole numbers only.  
 > Precision 8 = Units can be divided into units of 0.00000001 of the whole, exactly like Bitcoin.  
 </details>
+
+<details><summary>8. Maximum Supply</summary>
+
+</details
