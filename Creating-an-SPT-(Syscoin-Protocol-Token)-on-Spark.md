@@ -2,7 +2,7 @@
 
 # Creating an SPT Token on Spark
 
-#### CLICK TO EXPAND
+#### (CLICK TO EXPAND)
 
 <details><summary>Install Spark wallet</summary>
 
