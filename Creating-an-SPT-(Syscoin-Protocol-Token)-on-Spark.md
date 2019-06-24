@@ -79,4 +79,10 @@ ___
 
 <details><summary>6. Maximum Supply</summary>
 
+![](https://github.com/syscoin/Wiki-Resources/blob/master/Spark/SPT_Creation/images/MaximumSupply.png)  
+* _Maximum Supply_ is a number you set as the maximum number of your tokens that can ever be created.  
+* Your _Initial Supply_ will be taken out of this number.
+* _Total Supply_ can never exceed _Maximum Supply_  
+> Example:
+> Maximum supply = 1000000, Initial supply=1000. Total supply=1000
 </details
