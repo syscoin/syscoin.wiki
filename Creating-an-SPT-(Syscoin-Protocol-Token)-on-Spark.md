@@ -88,3 +88,7 @@ ___
 > Example:
 > Maximum supply = 1000000, Initial supply=1000. Total supply=1000
 </details
+
+<details><summary>6. Update Flags</summary>
+
+</details>
