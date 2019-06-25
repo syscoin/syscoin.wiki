@@ -126,3 +126,7 @@ _Update Flags_ set editable token parameters. Each permission flag has a unique 
 > 31 _(1+2+4+8+16)_ = Full permissions.
 
 </details>
+
+<details><summary>8. Witness</summary>  
+
+</details>
