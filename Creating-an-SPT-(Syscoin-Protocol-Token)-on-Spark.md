@@ -28,7 +28,9 @@ ___
 <details><summary>1. Token Symbol</summary>
 
 ![](https://github.com/syscoin/Wiki-Resources/blob/master/Spark/SPT_Creation/images/SymbolField.png)  
-* The _Token Symbol_ field is a 3 to 8 character alphanumeric string used to identify your token on exchanges, wallets, block explorers and any application that supports SPT's. Symbols may contain letters or numbers only. All Symbols must be uppercase and not contain any special characters.    
+
+The _Token Symbol_ field is a 3 to 8 character alphanumeric string used to identify your token on exchanges, wallets, block explorers and any application that supports SPT's. Symbols may contain letters or numbers only. All Symbols must be uppercase and not contain any special characters.    
+
 * This is a REQUIRED field.    
 * Some exchanges support a maximum of 5 characters.  
 >Examples:  
@@ -39,7 +41,9 @@ ___
 <details><summary>2. Public Value</summary>
 
 ![](https://github.com/syscoin/Wiki-Resources/blob/master/Spark/SPT_Creation/images/PublicValue.png)  
-* _Public Value_ is a text string that includes any information you would like quickly and easily accessible to users through block explorers, wallets or other applications that support SPT's that gives details about your token, such as a short description or reason for creation.  
+
+ _Public Value_ is a text string that includes any information you would like quickly and easily accessible to users through block explorers, wallets or other applications that support SPT's that gives details about your token, such as a short description or reason for creation.  
+
 * This is NOT a REQUIRED field.  
 * Up to a maximum of 256 characters.  
 </details>
@@ -47,7 +51,9 @@ ___
 <details><summary>3. Owner Address</summary>
 
 ![](https://github.com/syscoin/Wiki-Resources/blob/master/Spark/SPT_Creation/images/OwnerAddress.png)  
-* _Owner Address_ is the address used to fund the creation of your token, and the owner of the allocation of tokens created in the _Initial Supply of Asset_.  
+
+_Owner Address_ is the address used to fund the creation of your token, and the owner of the allocation of tokens created in the _Initial Supply of Asset_.  
+
 * This is a REQUIRED field.  
 * The dropdown will show only Syscoin addresses with a balance large enough to create a token.
 * Choose one of the addresses in the dropdown.  
@@ -57,7 +63,9 @@ ___
 <details><summary>4. Initial Supply</summary>
 
 ![](https://github.com/syscoin/Wiki-Resources/blob/master/Spark/SPT_Creation/images/InitialSupply.png)  
-* _Initial Supply_ is the number of tokens created in the initial allocation, when you first create the token.   
+
+_Initial Supply_ is the number of tokens created in the initial allocation, when you first create the token.   
+
 * This is a REQUIRED field.  
 * These MUST NOT EXCEED the number of tokens in _Maximum Supply_.  
 * These WILL NOT appear in the _My Tokens_ page, but in the _Distribute Tokens_ page.  
@@ -68,10 +76,12 @@ ___
 <details><summary>5. Precision</summary>
   
 ![](https://github.com/syscoin/Wiki-Resources/blob/master/Spark/SPT_Creation/images/Precision.png)   
-* _Precision_ is the number of units that your token can be divisible by.  
+
+ _Precision_ is the number of units that your token can be divisible by.  
+
+* This is a REQUIRED field.  
 * Choose a number between 0 and 8 from the dropdown.  
 * Precision also affects _Maximum Supply_. There are a maximum 18 decimal places. Precision 0 will allow 9^18 indivisible tokens, Precision 1 will allow 9^17 tokens divisible by 10, Precision 2 will allow 9^16 tokens divisible by 100 etc.
-* This is a REQUIRED field.  
 * Default is set to 8 (Bitcoin Precision)
 
 > EXAMPLE:  
@@ -82,7 +92,9 @@ ___
 <details><summary>6. Maximum Supply</summary>
 
 ![](https://github.com/syscoin/Wiki-Resources/blob/master/Spark/SPT_Creation/images/MaximumSupply.png)  
-* _Maximum Supply_ is a number you set as the maximum number of your tokens that can ever be created.  
+
+_Maximum Supply_ is a number you set as the maximum number of your tokens that can ever be created.  
+
 * This is a REQUIRED field.  
 * You can set your maximum supply to any number between 1 and 1^18 (depending on _Precision_).  
 * Clicking the blue _maximum supply_ button will autofill the form field with the the highest number allowed to be created.  
@@ -90,8 +102,26 @@ ___
 * _Total Supply_ can never exceed _Maximum Supply_.    
 > Example:
 > Maximum supply = 1000000, Initial supply=1000. Total supply=1000
-</details
+</details>
 
-<details><summary>6. Update Flags</summary>
+<details><summary>7. Update Flags</summary>  
+
+_Update Flags_ define editable token parameters. Each permission flag has a unique number, the sum of which define  perameters the owner can change after token creation. 
+ 
+| FLAG | EDITABLE |   
+| --- | --- |  
+| 1 | Admin Status |  
+| 2 | Can Edit Public Field |   
+| 4 | Can Edit Smart Contract (Ethereum) Address | 
+| 8 | Can Update Supply |   
+| 16 | Can Change Flags (Admin Status Required) |  
+
+* This is a REQUIRED field.
+* All flags (Full permissions, or 31) is the default setting.
+> Example:
+> The creator wants to be able to update total supply (mint new tokens) and the description, but does not want the  Ethereum smart contract to ever be editable, so they choose flags 2 and 8 (Can edit public field and supply) only.   
+> 10 _(2+8=10)_ = Can edit public field and update supply but no other permissions.  
+>
+> 31 _(1+2+4+8+16)_ = Full permissions.
 
 </details>
