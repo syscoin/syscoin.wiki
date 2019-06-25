@@ -2,7 +2,7 @@
 
 # Creating an SPT Token on Spark
 
-#### (CLICK TO EXPAND)
+## INSTRUCTIONS (CLICK TO EXPAND)
 
 <details><summary>Install Spark wallet</summary>
 
@@ -19,11 +19,12 @@ Syscoin can be purchased at [Bittrex](https://international.bittrex.com/Market/I
 ![](https://github.com/syscoin/Wiki-Resources/blob/master/Spark/SPT_Creation/images/CreateTokenMenu.png)  
 You will see the Issue New Token form with 9 fields:
 ![](https://github.com/syscoin/Wiki-Resources/blob/master/Spark/SPT_Creation/images/IssueNewTokenDialogue.png)  
-* You will need to complete each field of this form with the specifications for your token. More information on each form field and what they are are detailed below:
+* You will need to complete each field of this form with the specifications and parameters of your token. 
+#### More information on each form field is detailed below:
 ___
 </details>
 
-### Form Field Details  
+### FORM FIELD DETAILS
 
 <details><summary>1. Token Symbol</summary>
 
@@ -106,7 +107,7 @@ _Maximum Supply_ is a number you set as the maximum number of your tokens that c
 
 <details><summary>7. Update Flags</summary>  
 
-_Update Flags_ define editable token parameters. Each permission flag has a unique number, the sum of which define  parameters the owner can change after token creation. 
+_Update Flags_ set editable token parameters. Each permission flag has a unique number, the sum of which define  parameters the owner can change after token creation. 
  
 | FLAG | EDITABLE |   
 | --- | --- |  
