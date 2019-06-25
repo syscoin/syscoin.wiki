@@ -29,8 +29,8 @@ ___
 
 ![](https://github.com/syscoin/Wiki-Resources/blob/master/Spark/SPT_Creation/images/SymbolField.png)  
 * The _Token Symbol_ field is a 3 to 8 character alphanumeric string used to identify your token on exchanges, wallets, block explorers and any application that supports SPT's. Symbols may contain letters or numbers only. All Symbols must be uppercase and not contain any special characters.    
-* Some exchanges support a maximum of 5 characters.
 * This is a REQUIRED field.    
+* Some exchanges support a maximum of 5 characters.  
 >Examples:  
 >```aA& ``` - is not a valid Symbol  
 >```APX12``` - is a valid Symbol  
@@ -39,24 +39,26 @@ ___
 <details><summary>2. Public Value</summary>
 
 ![](https://github.com/syscoin/Wiki-Resources/blob/master/Spark/SPT_Creation/images/PublicValue.png)  
-* _Public Value_ is a text string that includes any information you would like quickly and easily accessible to users through block explorers, wallets or other applications that support SPT's that gives details about your token, such as a short description or reason for creation.
+* _Public Value_ is a text string that includes any information you would like quickly and easily accessible to users through block explorers, wallets or other applications that support SPT's that gives details about your token, such as a short description or reason for creation.  
+* This is NOT a REQUIRED field.  
 * Up to a maximum of 256 characters.  
-* This is NOT a REQUIRED field.
 </details>
 
 <details><summary>3. Owner Address</summary>
 
 ![](https://github.com/syscoin/Wiki-Resources/blob/master/Spark/SPT_Creation/images/OwnerAddress.png)  
 * _Owner Address_ is the address used to fund the creation of your token, and the owner of the allocation of tokens created in the _Initial Supply of Asset_.  
+* This is a REQUIRED field.  
 * The dropdown will show only Syscoin addresses with a balance large enough to create a token.
 * Choose one of the addresses in the dropdown.  
-* This is a REQUIRED field.
+
 
 </details>
 <details><summary>4. Initial Supply</summary>
 
 ![](https://github.com/syscoin/Wiki-Resources/blob/master/Spark/SPT_Creation/images/InitialSupply.png)  
 * _Initial Supply_ is the number of tokens created in the initial allocation, when you first create the token.   
+* This is a REQUIRED field.  
 * These MUST NOT EXCEED the number of tokens in _Maximum Supply_.  
 * These WILL NOT appear in the _My Tokens_ page, but in the _Distribute Tokens_ page.  
 * These can only be distributed using the _Distribute Tokens_ function.  
@@ -69,7 +71,7 @@ ___
 * _Precision_ is the number of units that your token can be divisible by.  
 * Choose a number between 0 and 8 from the dropdown.  
 * Precision also affects _Maximum Supply_. There are a maximum 18 decimal places. Precision 0 will allow 9^18 indivisible tokens, Precision 1 will allow 9^17 tokens divisible by 10, Precision 2 will allow 9^16 tokens divisible by 100 etc.
-* This is a REQUIRED field.
+* This is a REQUIRED field.  
 * Default is set to 8 (Bitcoin Precision)
 
 > EXAMPLE:  
@@ -81,6 +83,7 @@ ___
 
 ![](https://github.com/syscoin/Wiki-Resources/blob/master/Spark/SPT_Creation/images/MaximumSupply.png)  
 * _Maximum Supply_ is a number you set as the maximum number of your tokens that can ever be created.  
+* This is a REQUIRED field.  
 * You can set your maximum supply to any number between 1 and 1^18 (depending on _Precision_).  
 * Clicking the blue _maximum supply_ button will autofill the form field with the the highest number allowed to be created.  
 * Your _Initial Supply_ will be taken out of this number.  
