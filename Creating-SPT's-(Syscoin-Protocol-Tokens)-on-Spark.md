@@ -129,4 +129,7 @@ _Update Flags_ set editable token parameters. Each permission flag has a unique 
 
 <details><summary>8. Witness</summary>  
 
+![](https://github.com/syscoin/Wiki-Resources/blob/master/Spark/SPT_Creation/images/Witness.png)  
+_Witness_ is an address that will sign as a witness to the creation of the token for web-of-trust notarization of this transaction.
+* This is NOT a REQUIRED field.  
 </details>
