@@ -106,7 +106,7 @@ _Maximum Supply_ is a number you set as the maximum number of your tokens that c
 
 <details><summary>7. Update Flags</summary>  
 
-_Update Flags_ define editable token parameters. Each permission flag has a unique number, the sum of which define  perameters the owner can change after token creation. 
+_Update Flags_ define editable token parameters. Each permission flag has a unique number, the sum of which define  parameters the owner can change after token creation. 
  
 | FLAG | EDITABLE |   
 | --- | --- |  
