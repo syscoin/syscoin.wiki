@@ -107,6 +107,7 @@ _Maximum Supply_ is a number you set as the maximum number of your tokens that c
 
 <details><summary>7. Update Flags</summary>  
 
+![](https://github.com/syscoin/Wiki-Resources/blob/master/Spark/SPT_Creation/images/UpdateFlags.png)  
 _Update Flags_ set editable token parameters. Each permission flag has a unique number, the sum of which define  parameters the owner can change after token creation. 
  
 | FLAG | EDITABLE |   
@@ -130,6 +131,6 @@ _Update Flags_ set editable token parameters. Each permission flag has a unique 
 <details><summary>8. Witness</summary>  
 
 ![](https://github.com/syscoin/Wiki-Resources/blob/master/Spark/SPT_Creation/images/Witness.png)  
-_Witness_ is an address that will sign as a witness to the creation of the token for web-of-trust notarization of this transaction.
+_Witness_ is a Syscoin address that will sign as a witness to the creation of the token for web-of-trust notarization of this transaction.
 * This is NOT a REQUIRED field.  
 </details>
