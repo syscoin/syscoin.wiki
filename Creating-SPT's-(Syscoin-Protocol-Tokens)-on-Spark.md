@@ -138,7 +138,7 @@ _Witness_ is a Syscoin address that will sign as a witness to the creation of th
 <details><summary>9. Contract</summary>  
 
 ![](https://github.com/syscoin/Wiki-Resources/blob/master/Spark/SPT_Creation/images/Contract.png)  
-_Contract_ is the address for the Ethereum token contract for SyscoinX bridge. 
+_Contract_ is the address for the Ethereum token contract used on the Ethereum side of the Syscoin Bridge. 
 * This is NOT a REQUIRED field.  
 * Must be in hex and not include the '0x' format tag.  
 * Leave empty for no smart contract bridge.  
