@@ -52,9 +52,9 @@ If `getblockchaininfo` shows that `geth_sync_status` stuck at waiting, check if 
  
 If sysrelayer.nod is not running, please find the installed location for Syscoin Core.  
 Default path is as the following:  
-Windows: `C:\Program Files\Syscoin`  
-MacOS: `/Applications/Syscoin-Qt.app/Contents/MacOS/`  
-Linux: `/usr/local/bin`  
+**Windows:** `C:\Program Files\Syscoin`  
+**MacOS:** `/Applications/Syscoin-Qt.app/Contents/MacOS/`  
+**Linux:** `/usr/local/bin`  
 
 Check if a file named scrypt.node exists. If yes, remove this file and restart Syscoin
 
