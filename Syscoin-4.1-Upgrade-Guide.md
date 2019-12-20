@@ -60,3 +60,7 @@ After Syscoin 4.0.x is uninstalled, please proceed to installing 4.1.0 normally
 
 3. If syncing stops altogether, delete your `geth` folder from within your **Data Folder** and re-syc from scratch.
 
+4. No Peers: If you have issues finding peers add:  
+`addnode=52.203.169.241`  
+to your `syscoin.conf` file which can be found in your **Data Folder**.
+
