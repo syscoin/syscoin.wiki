@@ -1,16 +1,16 @@
 ## Back up FIRST!
 
-1. Based on your OS, locate your wallet.dat. This file contains your private key information so please back up this file before proceeding.  
+1. Based on your OS, locate your wallet.dat within your **Data Folder**. This file contains your private key information so please back up this file before proceeding.  
 
-* **For Windows**, the default directory is located at  
+* **For Windows**, the **Data Folder** is located at  
 `%APPDATA%\Syscoin`  
 or  
 `C:\Users\YourUserName\Appdata\Roaming\Syscoin`
 
-* **For Linux**, the default directory is located at  
+* **For Linux**, the **Data Folder** is located at  
 `~/.syscoin`
 
-* **For MacOS**, the default directory is located at  
+* **For MacOS**, the **Data Folder** is located at  
 `~/Library/Application Support/Syscoin`
 
 2. Copy the wallet.dat to somewhere safe
@@ -45,16 +45,18 @@ The uninstallation process will not remove your Syscoin data directory.
 After Syscoin 4.0.x is uninstalled, please proceed to installing 4.1.0 normally
 
 ## Troubleshooting
-If `getblockchaininfo` shows that `geth_sync_status` stuck at waiting, check if the following processes are running:
-
+1. If `getblockchaininfo` shows that `geth_sync_status` stuck at waiting, check if the following processes are running:  
 `sysgeth.nod`  
-`sysrelayer.nod`  
- 
-If sysrelayer.nod is not running, please find the installed location for Syscoin Core.  
-Default path is as the following:  
+`sysrelayer.nod`   
+
+* If `sysrelayer.nod` is not running, please find the **Installation Folder** for Syscoin Core.  
+
+* Default **Installation Folders** are found here:  
 **Windows:** `C:\Program Files\Syscoin`  
 **MacOS:** `/Applications/Syscoin-Qt.app/Contents/MacOS/`  
 **Linux:** `/usr/local/bin`  
 
-Check if a file named scrypt.node exists. If yes, remove this file and restart Syscoin
+2. Check if a file named scrypt.node exists in your **Installation Folder**. If yes, remove this file and restart Syscoin.
+
+3. If syncing stops altogether, delete your `geth` folder from within your **Data Folder** and re-syc from scratch.
 
